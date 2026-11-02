@@ -26,7 +26,7 @@ export const experience: Role[] = [
       "Built the frontend of Stackly, an all-in-one platform for agencies that covers websites, funnels, CRM and client projects. Joined as Associate Frontend Engineer and was promoted to Senior Frontend Engineer.",
     highlights: [
       "Worked with the Stackly agency platform (settings, workspaces and modules) in React and Vite, and built the Pages, Funnels, CRM reporting and Clients/Projects modules from component design and state through code review, QA and release.",
-      "Introduced Redux Toolkit across the platform, replacing scattered localStorage state (including login data) with one predictable store, and maintained the multi-workspace workflow.",
+      "Introduced Redux Toolkit across the platform, replacing scattered localStorage state with one predictable store, and maintained the multi-workspace workflow.",
       "Built the GrapesJS page and funnel builders: drag-and-drop sections, interactive blocks, custom video handling, inline rich-text editing, device previews, layers, motion, sub-pages and publishing to custom domains.",
       "Shipped 30+ page templates and 17 funnel step types, each with its own templates (from portfolios to lead capture), plus a custom editor in the Projects and Clients modules.",
       "Integrated Magnus Intelligence (AI) throughout the builders: prompt-to-landing-page in standard and 3D layouts, section-level generation, and file and image attachments previewed in the editor.",
