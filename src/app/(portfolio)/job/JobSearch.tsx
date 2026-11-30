@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, type ReactNode } from "react";
-import { LuArrowUpRight, LuBriefcase, LuClock3, LuMessageSquareText } from "react-icons/lu";
+import { LuArrowUpRight, LuBriefcase, LuCheck, LuClock3, LuMessageSquareText } from "react-icons/lu";
 import {
   contractTitles,
   hiringPosts,
@@ -13,6 +13,7 @@ import {
   type JobBoard,
   type SearchWindow,
 } from "./search-links";
+import { useRecentSearches } from "./useRecentSearches";
 
 const boards = [
   { value: "linkedin", label: "LinkedIn" },
@@ -49,17 +50,42 @@ function FilterOption({
   );
 }
 
-function SearchLink({ href, label }: { href: string; label: string }) {
+function SearchLink({
+  href,
+  label,
+  opened,
+  onOpen,
+}: {
+  href: string;
+  label: string;
+  opened: boolean;
+  onOpen: (href: string) => void;
+}) {
   return (
     <li className="max-w-full">
       <a
         href={href}
         target="_blank"
         rel="noopener noreferrer"
-        className="group inline-flex min-h-10 items-center gap-2 rounded-lg border border-line bg-surface px-3 py-2 text-sm leading-tight font-medium text-ink transition hover:border-accent/45 hover:bg-accent-soft"
+        onClick={() => onOpen(href)}
+        onAuxClick={(event) => {
+          if (event.button === 1) onOpen(href);
+        }}
+        className={`group inline-flex min-h-10 items-center gap-2 rounded-lg border px-3 py-2 text-sm leading-tight font-medium text-ink transition ${
+          opened
+            ? "border-accent/45 bg-accent-soft hover:bg-accent/15"
+            : "border-line bg-surface hover:border-accent/45 hover:bg-surface-2"
+        }`}
       >
         {label}
-        <LuArrowUpRight aria-hidden className="size-3.5 shrink-0 text-muted group-hover:text-accent" />
+        {opened ? (
+          <>
+            <LuCheck aria-hidden className="size-3.5 shrink-0 text-accent" />
+            <span className="sr-only"> (opened recently)</span>
+          </>
+        ) : (
+          <LuArrowUpRight aria-hidden className="size-3.5 shrink-0 text-muted group-hover:text-accent" />
+        )}
       </a>
     </li>
   );
@@ -70,6 +96,11 @@ const listClass = "flex flex-wrap gap-2";
 export default function JobSearch() {
   const [board, setBoard] = useState<JobBoard>("linkedin");
   const [window, setWindow] = useState<SearchWindow>("day");
+  const { opened, recordOpened } = useRecentSearches();
+
+  function renderSearchLink(label: string, href: string) {
+    return <SearchLink key={href} href={href} label={label} opened={opened.has(href)} onOpen={recordOpened} />;
+  }
 
   return (
     <div className="mt-8 overflow-hidden rounded-2xl border border-line bg-surface shadow-sm sm:mt-10">
@@ -119,9 +150,7 @@ export default function JobSearch() {
               Hiring posts
             </h2>
             <ul className={listClass}>
-              {hiringPosts.map(({ label, keywords }) => (
-                <SearchLink key={label} label={label} href={hiringPostUrl(keywords, window)} />
-              ))}
+              {hiringPosts.map(({ label, keywords }) => renderSearchLink(label, hiringPostUrl(keywords, window)))}
             </ul>
           </section>
         )}
@@ -132,15 +161,11 @@ export default function JobSearch() {
             Remote jobs
           </h2>
           <ul className={listClass}>
-            {jobTitles.map((title) => (
-              <SearchLink key={title} label={title} href={remoteJobUrl(title, board, window)} />
-            ))}
+            {jobTitles.map((title) => renderSearchLink(title, remoteJobUrl(title, board, window)))}
           </ul>
           <h3 className="mt-5 mb-2 text-sm font-semibold text-muted">Contract roles</h3>
           <ul className={listClass}>
-            {contractTitles.map((title) => (
-              <SearchLink key={title} label={title} href={remoteJobUrl(title, board, window, true)} />
-            ))}
+            {contractTitles.map((title) => renderSearchLink(title, remoteJobUrl(title, board, window, true)))}
           </ul>
         </section>
       </div>
