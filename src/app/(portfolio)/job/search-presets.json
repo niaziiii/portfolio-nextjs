@@ -1,0 +1,133 @@
+{
+  "linkedinGeoId": 92000000,
+  "indeedLocation": "Remote",
+  "linkedinPosts": [
+    {
+      "label": "Frontend/React · remote · send CV",
+      "keywords": "hiring (\"React developer\" OR \"Frontend developer\" OR \"Frontend engineer\") remote (\"send your CV\" OR \"send your resume\" OR \"share your CV\")"
+    },
+    {
+      "label": "Next.js/React · email in post",
+      "keywords": "hiring (\"Next.js\" OR \"React.js\") developer (\"gmail.com\" OR \"email your CV\" OR \"send CV\")"
+    },
+    {
+      "label": "Full stack React/Node · remote",
+      "keywords": "hiring (\"Full Stack developer\" OR \"Full Stack engineer\" OR \"Fullstack developer\") (React OR \"Node.js\") remote"
+    },
+    {
+      "label": "MERN · send CV",
+      "keywords": "\"MERN stack\" hiring (\"send your CV\" OR \"share your CV\" OR \"send your resume\" OR email)"
+    },
+    {
+      "label": "TypeScript · worldwide",
+      "keywords": "hiring TypeScript (React OR \"Node.js\") (\"remote worldwide\" OR \"work from anywhere\" OR \"fully remote\" OR \"anywhere in the world\")"
+    },
+    {
+      "label": "Software/Product engineer · React",
+      "keywords": "hiring (\"Software Engineer\" OR \"Product Engineer\") (React OR \"Next.js\") remote (CV OR email)"
+    },
+    {
+      "label": "Contract/freelance React",
+      "keywords": "(contract OR freelance) hiring (\"React developer\" OR \"Next.js developer\" OR \"Frontend developer\") remote"
+    },
+    {
+      "label": "Project · freelance dev needed",
+      "keywords": "(\"looking for a freelance\" OR \"need a freelance\" OR \"freelance developer needed\") (React OR \"Next.js\" OR \"Full Stack\" OR MERN)"
+    },
+    {
+      "label": "Contract · months/project",
+      "keywords": "(\"month contract\" OR \"project based\" OR \"contract role\") (\"React developer\" OR \"Next.js developer\" OR \"Full Stack developer\") remote"
+    },
+    {
+      "label": "Part-time/hourly React",
+      "keywords": "(\"part-time\" OR hourly) hiring (\"React developer\" OR \"Next.js developer\" OR \"Full Stack developer\") remote"
+    },
+    {
+      "label": "Senior · timezone-friendly",
+      "keywords": "hiring (\"Senior Frontend\" OR \"Senior React\" OR \"Senior Full Stack\") remote (EMEA OR \"GMT+5\" OR Asia OR \"any timezone\")"
+    },
+    {
+      "label": "\"We're looking for\"",
+      "keywords": "(\"we are looking for\" OR \"we're looking for\") (\"React developer\" OR \"Frontend developer\" OR \"Full Stack developer\") remote"
+    },
+    {
+      "label": "Pakistan cities · React/MERN",
+      "keywords": "hiring (\"React developer\" OR \"MERN stack developer\" OR \"Frontend developer\") (Lahore OR Karachi OR Islamabad OR Rawalpindi)"
+    },
+    {
+      "label": "Pakistan · full stack/Next.js · CV",
+      "keywords": "hiring (\"Full Stack developer\" OR \"Next.js developer\" OR \"Node.js developer\") Pakistan (\"share your CV\" OR \"send your CV\" OR email)"
+    },
+    {
+      "label": "Pakistan · remote/WFH",
+      "keywords": "hiring (React OR MERN OR \"Next.js\") (remote OR \"work from home\" OR WFH) Pakistan"
+    },
+    {
+      "label": "Pakistan · senior",
+      "keywords": "hiring (\"Senior Frontend\" OR \"Senior Full Stack\" OR \"Senior React\") (Lahore OR Islamabad OR Karachi OR Pakistan)"
+    },
+    {
+      "label": "Multan",
+      "keywords": "hiring developer Multan (React OR \"Full Stack\" OR MERN OR \"Next.js\")"
+    },
+    {
+      "label": "UAE · visa/relocation",
+      "keywords": "hiring (\"React developer\" OR \"Frontend developer\" OR \"Full Stack developer\") (Dubai OR \"Abu Dhabi\" OR UAE) (visa OR relocation)"
+    },
+    {
+      "label": "Saudi · visa/relocation",
+      "keywords": "hiring (\"React developer\" OR \"Frontend developer\" OR \"Full Stack developer\") (Riyadh OR Jeddah OR KSA OR \"Saudi Arabia\") (visa OR relocation)"
+    },
+    {
+      "label": "Qatar/Bahrain/Kuwait/Oman",
+      "keywords": "hiring (\"Frontend developer\" OR \"React developer\" OR \"Full Stack developer\") (Doha OR Qatar OR Bahrain OR Kuwait OR Muscat) visa"
+    },
+    {
+      "label": "Visa sponsorship · any country",
+      "keywords": "(\"visa sponsorship\" OR \"relocation support\" OR \"relocation package\") (\"Frontend Engineer\" OR \"React Developer\" OR \"Full Stack Engineer\") hiring"
+    },
+    {
+      "label": "Germany/Netherlands relocation",
+      "keywords": "hiring (React OR \"Frontend Engineer\" OR \"Full Stack\") (Germany OR Netherlands OR Berlin OR Amsterdam) (relocation OR \"visa sponsorship\")"
+    },
+    {
+      "label": "AI/LLM product engineer",
+      "keywords": "hiring (\"AI Product Engineer\" OR \"AI-native\" OR \"LLM integration\" OR \"AI features\") (React OR \"Next.js\" OR \"Full Stack\") remote"
+    },
+    {
+      "label": "Founding engineer · visa sponsored",
+      "keywords": "hiring (\"Founding Engineer\" OR \"Founding Full Stack Engineer\" OR \"Founding Software Engineer\") (visa OR relocation OR sponsor)"
+    },
+    {
+      "label": "Singapore/APAC · timezone-friendly",
+      "keywords": "hiring (React OR \"Full Stack\" OR \"Frontend Engineer\") remote (Singapore OR APAC OR \"GMT+8\" OR \"UTC+8\")"
+    },
+    {
+      "label": "Hashtags (test once)",
+      "keywords": "#hiring (#reactjs OR #nextjs OR #mernstack OR #frontenddeveloper) (remote OR Pakistan)"
+    }
+  ],
+  "titles": [
+    "Frontend Engineer",
+    "Senior Frontend Engineer",
+    "Frontend Developer",
+    "React Developer",
+    "Next.js Developer",
+    "Full Stack Engineer",
+    "Full Stack Developer",
+    "MERN Stack Developer",
+    "JavaScript Developer",
+    "TypeScript Developer",
+    "Software Engineer React",
+    "Product Engineer",
+    "Web Developer",
+    "Founding Engineer",
+    "AI Product Engineer"
+  ],
+  "contractTitles": [
+    "React Developer",
+    "Next.js Developer",
+    "Full Stack Developer",
+    "Frontend Developer"
+  ]
+}
